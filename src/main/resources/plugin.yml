@@ -1,0 +1,17 @@
+name: CrateKeyLogger
+main: com.CrateKeyLogger
+version: ${version}
+api-version: 1.13
+author: Kre0lidge
+description: A simple plugin to log crate keys given manually
+
+commands:
+  ckl:
+    description: Crate Key Logger main command
+    usage: /ckl [log|reload|stats]
+    permission: cklogger.admin
+
+permissions:
+  cklogger.admin:
+    description: Use commands.
+    default: op
